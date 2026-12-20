@@ -6,7 +6,7 @@ The project presents my professional identity, technical skills and contact info
 
 ## Live Preview
 
-Coming soon — GitHub Pages deployment.
+ https://m-patric.github.io/avefold-profile-card/    — GitHub Pages deployment.
 
 ## About the Project
 
